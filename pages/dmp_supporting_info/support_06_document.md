@@ -40,7 +40,9 @@ This chapter includes information about how metadata and other accompanying info
 
 Metadata is data about data, providing the necessary context that allows  understanding or use of data. Providing this information in a structured way facilitates data reuse. Metadata can be descriptive (e.g. title, data content, date of creation), structural (e.g. explaining file organisation), inform about data provenance (e.g. data origin, versions), administrative (e.g. access permissions), legal (e.g. data license), or technical (e.g. data format, tools and software). A metadata standard is a predefined way of describing data.
 
-Often there will be multiple ways in which data and metadata can be linked within a project. Basic descriptive techniques will be relevant to many projects: these include structured and consistent naming of files and folders, using a  README-file to provide information, using embedded metadata in files, or using a separate metadata-file (a sidecar file for each file in the dataset). More advanced techniques that may be relevant include using a database system for linking metadata and data, or establishing a data/variable dictionary for the data in the project.
+Paradata is another term used to specifically describe information about how data is collected, used, reused, adapted, and shared. Whereas metadata describes the resource itself, paradata captures user activity and therefore serves as a separate layer of information.
+
+Often there will be multiple ways in which data and metadata and paradata can be linked within a project. Basic descriptive techniques will be relevant to many projects: these include structured and consistent naming of files and folders, using a  README-file to provide information, using embedded metadata/paradata in files, or using a separate metadata-file (a sidecar file for each file in the dataset). More advanced techniques that may be relevant include using a database system for linking metadata/paradata and data, or establishing a data/variable dictionary for the data in the project.
 
 Please consult the chapters in e.g. the [RDMkit for life sciences, the CESSDA Data Management Guide, or The Turing Way handbook for more information, e.g. on what to write in a README-file](/pages/support_06_document#further-resources).
 
@@ -51,12 +53,12 @@ _Supplementary info: Almost all computer systems will provide some system metada
 A metadata standard/schema is a predefined set of attributes to describe data in a clear and consistent way. Metadata standards/schemas can be generic or discipline-specific, and research communities have worked together to define what kind of metadata is needed when research of a certain kind is performed and described. Metadata standards/schemas are structured and machine-readable. Complete metadata helps to organise data during the project, and is necessary for data archiving.
 
 Most research data repositories implement specific standards, and the use of a particular archive often leads to the use of a particular metadata standard.  It is therefore useful to investigate suitable data repositories and respective metadata standards (or "Minimal Information Standards") early in the research process to make sure relevant metadata is collected when it first becomes available.\
-To enter information about "Minimal Information Standards" that will be applied, standards from the [FAIRsharing registry of standards](https://fairsharing.org/search?fairsharingRegistry=Standard) can be selected in the Wizard.
+To enter information about metadata standards that will be applied, standards from the [FAIRsharing registry of standards](https://fairsharing.org/search?fairsharingRegistry=Standard) can be selected in the Wizard.
 
 Some examples of metadata standards:
 
 * [DataverseNO](https://dataverse.no/) institutional archives
-    * The metadata standard in DataverseNO combines generic and discipline-specific elements. The [user guide](https://site.uit.no/dataverseno/deposit/deposit-your-data/#enter-metadata) provides detailed guidance.
+    * The metadata standard in DataverseNO combines generic and discipline-specific elements. The [user guide](https://info.dataverse.no/deposit/deposit-your-data/#describe-your-dataset-using-metadata) provides detailed guidance.
 * Life sciences
     * [The European Nucleotide Archive (ENA)](https://www.ebi.ac.uk/ena/) requires that all samples must conform to a defined checklist of expected metadata values, and provides [checklists](https://www.ebi.ac.uk/ena/browser/checklists) for different types of samples. The [ELIXIR Norway helpdesk](/pages/support_00_local_disc#elixir-norway---life-sciences) may assist with data archiving.
 * Language sciences
