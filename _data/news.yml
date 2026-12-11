@@ -1,3 +1,7 @@
+- name: Version update
+  date: 2026-12-04
+  description: >
+    Together with updating the instance to FAIR Wizard version 5.0.0, all projects have been migrated to the most recent version of the Knowledge Model (1.2.2). If you should experience any problems, please contact your [local support](/pages/support_00_local_disc#institutional-rdm-support-alphabetical-order).
 - name: Norwegian DSW Knowledge Model v1.2.1
   date: 2026-06-16
   description: >
