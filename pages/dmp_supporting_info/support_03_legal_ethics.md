@@ -249,6 +249,7 @@ Institutional privacy policies:
 * [Norwegian University of Science and Technology (NTNU)](https://i.ntnu.no/wiki/-/wiki/English/NTNU+-+privacy+policy)
 * [University of Bergen (UiB)](https://www4.uib.no/en/about-uib/privacy-policy-for-the-university-of-bergen)
 * [University of Oslo (UiO)](https://www.uio.no/english/for-employees/support/privacy-dataprotection/personal-data-in-research.html)
+* [Oslo University Hospital (OUS)](https://www.oslo-universitetssykehus.no/personvern/ny-felles-melderutine-til-personvernombud-eller-informasjonssikkerhetsleder/)
 * [UiT The Arctic University of Norway (UiT)](https://uit.no/regelverk/sentraleregler#innhold_742141)
 
 
@@ -275,6 +276,10 @@ Institutional privacy routines:
     * [UiO Quality assurance system for health and medical research](https://www.uio.no/english/for-employees/support/research/quality-system-for-health-research/index.html "2024-10-30")
     * [Privacy protection and research papers (student projects)](https://www.uio.no/english/studies/examinations/privacy-protection/ "2025-07-18")
     * [Privacy declarations for UiO](https://www.uio.no/english/about/regulations/privacy-declarations/ "2024-10-30")
+* Oslo University Hospital (OUS)
+    * [Reporting processing of personal data to the Data Protection Officer or Information Security Lead at OUS (in Norwegian)](https://www.oslo-universitetssykehus.no/personvern/ny-felles-melderutine-til-personvernombud-eller-informasjonssikkerhetsleder/ "2026-12-13")
+    * [Health research projects at OUS (in Norwegian)](https://www.oslo-universitetssykehus.no/forskningsstotte/helseforskningsprosjekter/  "2026-12-13")
+    * [Privacy policy for OUS](https://www.oslo-universitetssykehus.no/personvern/personvernerklering/  "2026-12-13")
 * UiT The Arctic University of Norway (UiT)
     * [Processing of personal data in research projects](https://en.uit.no/research/ethics/art?p_document_id=754184 "2024-07-16")
     * [Data protection/ Privacy at UiT](https://en.uit.no/om/informationsecurity#kapittel_705927 "2024-07-16")
@@ -295,6 +300,7 @@ If you already described the processing of personal data in detail in other syst
     * [RETTE at UiB](https://rette.app.uib.no/)
     * [NTNU guidance for Data Protection Impact Assessment (DPIA)](https://i.ntnu.no/wiki/-/wiki/English/Data+protection+impact+assessment "2024-10-30")
     * [UiO Quality assurance system for health and medical research](https://www.uio.no/english/for-employees/support/research/quality-system-for-health-research/index.html "2024-10-30")
+    * [UOS Reporting processing of personal data (in Norwegian)](https://www.oslo-universitetssykehus.no/personvern/ny-felles-melderutine-til-personvernombud-eller-informasjonssikkerhetsleder/ "2026-12-13")
 * [Sikt notification form for personal data ('Sikt Meldeskjema')](https://sikt.no/en/notification-form-personal-data)
 * For agreements on data processing you can find inspiration in the [Data Agreement Wizard](https://dawid.elixir-luxembourg.org/) - - make sure to clarify the agreement(s) with your institutional legal person as well.
 
