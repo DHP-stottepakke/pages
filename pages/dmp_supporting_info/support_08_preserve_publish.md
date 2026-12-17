@@ -47,7 +47,7 @@ This chapter will guide you through the planning steps for making the data avail
 
 No matter whether the data may be published openly or not, the goal is always to make it as FAIR as possible. The [FAIR principles](https://www.go-fair.org/fair-principles/) have gained a lot of traction since their establishment, and have been applied to other research results such as [software](/pages/support_08_preserve_publish#if-applicable-list-research-softwarecomputational-modelssimulations-you-will-be-publishing). FAIR data implies that the following criteria should be fulfilled:
 
-[ ] Archived datasets have persistent identifiers
+*Archived datasets have persistent identifiers
 [ ] Archived datasets are indexed and findable in search engines
 [ ] Rich metadata is available for the archived datasets
 [ ] Metadata remains available even if data should be deleted
