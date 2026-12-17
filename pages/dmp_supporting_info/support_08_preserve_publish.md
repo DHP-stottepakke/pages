@@ -55,7 +55,7 @@ No matter whether the data may be published openly or not, the goal is always to
 [ ] The file formats used in archived datasets support interoperability
 * Controlled vocabularies/ontologies are used to describe data and datasets
 * Datasets link to related information where relevant
-[ ] Datasets are assigned a license that define conditions for reuse
+* Datasets are assigned a license that define conditions for reuse
 [ ] The archive will guarantee future availability and reuse of the datasets
 
 There are also online tools available to check wether a dataset is FAIR: [FAIRAware by DANS](https://fairaware.dans.knaw.nl/)
