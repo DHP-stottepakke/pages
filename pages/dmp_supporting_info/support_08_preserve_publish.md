@@ -54,7 +54,7 @@ No matter whether the data may be published openly or not, the goal is always to
 * Conditions for accessing the archived datasets are clearly specified (particularly if access is restricted)
 [ ] The file formats used in archived datasets support interoperability
 * Controlled vocabularies/ontologies are used to describe data and datasets
-[ ] Datasets link to related information where relevant
+* Datasets link to related information where relevant
 [ ] Datasets are assigned a license that define conditions for reuse
 [ ] The archive will guarantee future availability and reuse of the datasets
 
