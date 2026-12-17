@@ -50,7 +50,7 @@ No matter whether the data may be published openly or not, the goal is always to
 *Archived datasets have persistent identifiers
 * Archived datasets are indexed and findable in search engines
 [ ] Rich metadata is available for the archived datasets
-[ ] Metadata remains available even if data should be deleted
+* Metadata remains available even if data should be deleted
 [ ] Conditions for accessing the archived datasets are clearly specified (particularly if access is restricted)
 [ ] The file formats used in archived datasets support interoperability
 [ ] Controlled vocabularies/ontologies are used to describe data and datasets
